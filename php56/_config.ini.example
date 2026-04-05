@@ -1,0 +1,102 @@
+; =============================================================================
+; _config.ini — ConnectionFactory Konfiguration
+; Sections mit _test-Suffix werden bei ENV_TEST / Environment::Test verwendet.
+; =============================================================================
+
+
+; -----------------------------------------------------------------------------
+; Datenbank — Produktion
+; -----------------------------------------------------------------------------
+[db]
+host = localhost
+user = db_user
+pass = db_password
+name = db_name
+
+; -----------------------------------------------------------------------------
+; Datenbank — Test
+; -----------------------------------------------------------------------------
+[db_test]
+host = 127.0.0.1
+user = db_user_test
+pass = db_password_test
+name = db_name_test
+
+
+; -----------------------------------------------------------------------------
+; FTP — Produktion
+; -----------------------------------------------------------------------------
+[ftp]
+host = ftp.example.de
+user = ftp_user
+pass = ftp_password
+
+; -----------------------------------------------------------------------------
+; FTP — Test
+; -----------------------------------------------------------------------------
+[ftp_test]
+host = 127.0.0.1
+user = ftp_user_test
+pass = ftp_password_test
+
+
+; -----------------------------------------------------------------------------
+; eBay API — Produktion
+; -----------------------------------------------------------------------------
+[ebay]
+site_id             = 77
+compatability_level = 967
+dev_id              = your_dev_id_here
+app_id              = your_app_id_here
+cert_id             = your_cert_id_here
+server_url          = https://api.ebay.com/ws/api.dll
+oauth_url           = https://api.ebay.com/identity/v1/oauth2/token
+rest_url            = https://api.ebay.com
+user_token          = your_user_token_here
+ru_name             = your_ru_name_here
+rest_access_token   = your_rest_access_token_here
+rest_refresh_token  = your_rest_refresh_token_here
+rest_token_expires  = 0
+
+; -----------------------------------------------------------------------------
+; eBay API — Test / Sandbox
+; -----------------------------------------------------------------------------
+[ebay_test]
+site_id             = 77
+compatability_level = 967
+dev_id              = your_dev_id_here
+app_id              = your_sandbox_app_id_here
+cert_id             = your_sandbox_cert_id_here
+server_url          = https://api.sandbox.ebay.com/ws/api.dll
+oauth_url           = https://api.sandbox.ebay.com/identity/v1/oauth2/token
+rest_url            = https://api.sandbox.ebay.com
+user_token          = your_sandbox_user_token_here
+ru_name             = your_sandbox_ru_name_here
+rest_access_token   = your_sandbox_rest_access_token_here
+rest_refresh_token  = your_sandbox_rest_refresh_token_here
+rest_token_expires  = 0
+
+
+; -----------------------------------------------------------------------------
+; Mailer — Produktion
+; -----------------------------------------------------------------------------
+[mailer]
+host       = smtp.example.com
+username   = mail@example.com
+password   = your_password_here
+port       = 587
+encryption = STARTTLS
+from_email = mail@example.com
+from_name  = Your App Name
+
+; -----------------------------------------------------------------------------
+; Mailer — Test (z.B. Mailpit / Mailhog lokal)
+; -----------------------------------------------------------------------------
+[mailer_test]
+host       = localhost
+username   = test@example.com
+password   = test
+port       = 1025
+encryption = NONE
+from_email = test@example.com
+from_name  = Your App Name TEST
